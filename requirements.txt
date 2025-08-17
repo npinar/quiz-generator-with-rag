@@ -1,0 +1,8 @@
+gradio 
+openai 
+PyPDF2 
+faiss-cpu 
+sentence-transformers 
+numpy 
+pandas 
+python-dotenv
